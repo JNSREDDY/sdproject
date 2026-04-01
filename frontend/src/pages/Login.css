@@ -1,0 +1,445 @@
+/* =============================================
+   M LIBRARY — Professional Login Page
+   Split-screen: bold left panel + clean right form
+   ============================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+:root {
+  --black: #0d0d0d;
+  --white: #ffffff;
+  --grey-bg: #f5f6fa;
+  --grey-border: #e2e5ef;
+  --grey-text: #8a8fa8;
+  --blue: #1a73e8;
+  --blue-light: rgba(26, 115, 232, 0.1);
+  --input-bg: #f7f8fc;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: var(--grey-bg);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* =============================================
+   OUTER WRAPPER — full screen split card
+   ============================================= */
+.login-wrapper {
+  width: 100vw;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #e8ecf5 0%, #d8dff0 100%);
+  padding: 20px;
+}
+
+/* =============================================
+   LOGIN CARD — two-panel layout
+   ============================================= */
+.login-card {
+  display: flex;
+  width: 100%;
+  max-width: 980px;
+  min-height: 620px;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow:
+    0 24px 80px rgba(0, 0, 0, 0.14),
+    0 4px 16px rgba(0, 0, 0, 0.08);
+  animation: cardReveal 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes cardReveal {
+  from {
+    opacity: 0;
+    transform: translateY(32px) scale(0.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* =============================================
+   LEFT PANEL — library image banner
+   ============================================= */
+.login-banner {
+  width: 44%;
+  min-width: 44%;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  background: #0d0d0d;
+}
+
+.login-banner-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  opacity: 0.55;
+  transition: transform 8s ease;
+}
+
+.login-banner:hover .login-banner-img {
+  transform: scale(1.05);
+}
+
+.login-banner-overlay {
+  position: relative;
+  z-index: 2;
+  padding: 44px 40px;
+  width: 100%;
+  background: linear-gradient(to top,
+      rgba(0, 0, 0, 0.92) 0%,
+      rgba(0, 0, 0, 0.5) 55%,
+      rgba(0, 0, 0, 0.1) 100%);
+}
+
+.login-banner-icon {
+  font-size: 2.4rem;
+  display: block;
+  margin-bottom: 12px;
+  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.5));
+}
+
+.login-banner-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.6rem;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  margin: 0 0 10px;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.6);
+}
+
+.login-banner-sub {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.88rem;
+  font-weight: 300;
+  color: rgba(255, 255, 255, 0.6);
+  letter-spacing: 0.02em;
+  line-height: 1.6;
+}
+
+/* Keep welcome-text hidden if it still exists */
+.welcome-text {
+  display: none;
+}
+
+/* =============================================
+   RIGHT PANEL — the form side
+   ============================================= */
+.login-card form {
+  flex: 1;
+  background-color: var(--white);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px 56px;
+  gap: 0;
+  position: relative;
+}
+
+/* Top right subtle pattern */
+.login-card form::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 120px;
+  height: 120px;
+  background: radial-gradient(circle at top right, rgba(26, 115, 232, 0.07), transparent 70%);
+  pointer-events: none;
+}
+
+/* ── Form heading ── */
+.login-card form::after {
+  content: 'Welcome back';
+  display: block;
+  order: -1;
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--black);
+  margin-bottom: 8px;
+  letter-spacing: -0.02em;
+}
+
+/* =============================================
+   LABELS
+   ============================================= */
+.login-card form label {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #555;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+  margin-top: 24px;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.login-card form label:first-of-type {
+  margin-top: 32px;
+}
+
+/* =============================================
+   INPUTS — large, professional
+   ============================================= */
+.login-card form input {
+  width: 100%;
+  padding: 18px 20px;
+  background-color: var(--input-bg);
+  border: 2px solid var(--grey-border);
+  border-radius: 12px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--black);
+  outline: none;
+  transition:
+    border-color 0.22s ease,
+    background-color 0.22s ease,
+    box-shadow 0.22s ease,
+    transform 0.18s ease;
+}
+
+.login-card form input::placeholder {
+  color: #c0c6d8;
+}
+
+.login-card form input:hover {
+  border-color: #c5cce0;
+  background-color: #f2f4fb;
+}
+
+.login-card form input:focus {
+  border-color: var(--blue);
+  background-color: var(--white);
+  box-shadow:
+    0 0 0 4px var(--blue-light),
+    0 4px 14px rgba(26, 115, 232, 0.08);
+  transform: translateY(-1px);
+}
+
+/* =============================================
+   SIGN IN BUTTON
+   ============================================= */
+.login-card form button[type="submit"] {
+  width: 100%;
+  padding: 18px;
+  margin-top: 36px;
+  background-color: var(--black);
+  color: var(--white);
+  border: none;
+  border-radius: 12px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    transform 0.18s ease,
+    box-shadow 0.2s ease;
+  box-shadow: 0 6px 20px rgba(13, 13, 13, 0.22);
+  animation: fadeUp 0.5s 0.4s ease both;
+}
+
+.login-card form button[type="submit"]:hover {
+  background-color: #222;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(13, 13, 13, 0.28);
+}
+
+.login-card form button[type="submit"]:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 10px rgba(13, 13, 13, 0.18);
+}
+
+/* =============================================
+   SIGN UP LINK
+   ============================================= */
+.signup-text {
+  margin-top: 24px;
+  font-size: 0.85rem;
+  color: var(--grey-text);
+  text-align: center;
+  font-family: 'DM Sans', sans-serif;
+  animation: fadeUp 0.5s 0.5s ease both;
+}
+
+.signup-text span {
+  color: var(--blue);
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.2s ease, text-decoration 0.2s ease;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.signup-text span:hover {
+  color: #1558b0;
+}
+
+/* =============================================
+   ANIMATIONS
+   ============================================= */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =============================================
+   RESPONSIVE — stack on mobile
+   ============================================= */
+@media (max-width: 700px) {
+  .login-card {
+    flex-direction: column;
+    max-width: 440px;
+    min-height: auto;
+    border-radius: 18px;
+  }
+
+  .login-banner {
+    width: 100%;
+    min-width: 100%;
+    min-height: 200px;
+  }
+
+  .login-banner-title {
+    font-size: 2rem;
+  }
+
+  .login-banner-overlay {
+    padding: 28px 28px;
+  }
+
+  .login-card form {
+    padding: 40px 32px 48px;
+  }
+
+  .login-card form label:first-of-type {
+    margin-top: 20px;
+  }
+}
+
+
+/* Book List Button */
+.booklist-btn {
+  width: 100%;
+  padding: 16px;
+  background-color: transparent;
+  color: #1a1a1a;
+  border: 2px solid #1a1a1a;
+  border-radius: 12px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.18s ease;
+}
+
+.booklist-btn:hover {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.booklist-btn:active {
+  transform: translateY(0);
+}
+
+.chart-container {
+  margin-top: 2rem;
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.chart-container h3 {
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.pie-wrapper {
+  max-width: 350px;
+  margin: 0 auto;
+}
+
+/* ── Append to bottom of your existing Login.css ── */
+
+.role-toggle {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 4px;
+}
+
+.role-btn {
+  flex: 1;
+  padding: 13px;
+  background-color: transparent;
+  color: #555;
+  border: 2px solid var(--grey-border);
+  border-radius: 10px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  letter-spacing: 0.04em;
+}
+
+.role-btn:hover {
+  border-color: #999;
+  color: #222;
+}
+
+.role-btn.active {
+  background-color: #0d0d0d;
+  color: #ffffff;
+  border-color: #0d0d0d;
+  box-shadow: 0 4px 14px rgba(13, 13, 13, 0.2);
+}
+
+.login-error {
+  background: #fff0f0;
+  color: #c0392b;
+  border: 1px solid #f5c6c6;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 0.83rem;
+  font-family: 'DM Sans', sans-serif;
+  margin: 0;
+}

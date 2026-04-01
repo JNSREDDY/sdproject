@@ -1,0 +1,51 @@
+/* Sidebar link reset — NavLink renders an <a>, strip its styling */
+.sidebar-link {
+  text-decoration: none;
+  display: block;
+  width: 100%;
+}
+
+/* Thin separator between main nav and dashboard-specific items */
+.sidebar-divider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.12);
+  margin: 10px 8px;
+}
+
+/* Nav button — matches existing .sidebar nav button style */
+.sidebar-nav-btn {
+  width: 100%;
+  padding: 12px 14px;
+  background-color: transparent;
+  color: #ffffff;
+  border: none;
+  border-radius: 7px;
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(0.75rem, 1.2vw, 0.86rem);
+  font-weight: 400;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.2s ease, padding-left 0.2s ease;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sidebar-nav-btn:hover {
+  background-color: #333;
+  padding-left: 20px;
+}
+
+.sidebar-nav-btn:active {
+  background-color: #444;
+}
+
+/* Active route — same hover colour, no new colour introduced */
+.sidebar-link.active .sidebar-nav-btn,
+.active-nav-btn {
+  background-color: #333;
+  font-weight: 600;
+  border-left: 3px solid #1a73e8;
+  padding-left: 11px;
+}

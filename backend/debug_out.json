@@ -1,0 +1,332 @@
+﻿{
+  "users": [
+    {
+      "id": 2,
+      "username": "haritej"
+    },
+    {
+      "id": 1,
+      "username": "ishwar"
+    }
+  ],
+  "issued_books": [
+    {
+      "id": 1,
+      "book_id": 2,
+      "person_id": "786",
+      "person_name": "maha",
+      "status": "RETURNED"
+    },
+    {
+      "id": 2,
+      "book_id": 2,
+      "person_id": "456",
+      "person_name": "maha",
+      "status": "RETURNED"
+    },
+    {
+      "id": 3,
+      "book_id": 3,
+      "person_id": "456",
+      "person_name": "maha",
+      "status": "RETURNED"
+    },
+    {
+      "id": 4,
+      "book_id": 2,
+      "person_id": "gg",
+      "person_name": "uiyg",
+      "status": "RETURNED"
+    },
+    {
+      "id": 5,
+      "book_id": 2,
+      "person_id": "456",
+      "person_name": "maha",
+      "status": "RETURNED"
+    },
+    {
+      "id": 6,
+      "book_id": 19,
+      "person_id": "456",
+      "person_name": "maha",
+      "status": "RETURNED"
+    },
+    {
+      "id": 7,
+      "book_id": 2,
+      "person_id": "34546",
+      "person_name": "sdggtfer",
+      "status": "RETURNED"
+    },
+    {
+      "id": 8,
+      "book_id": 4,
+      "person_id": "5795",
+      "person_name": "lvbhjl",
+      "status": "RETURNED"
+    },
+    {
+      "id": 9,
+      "book_id": 2,
+      "person_id": "858",
+      "person_name": "yiykg",
+      "status": "RETURNED"
+    },
+    {
+      "id": 10,
+      "book_id": 3,
+      "person_id": "576547",
+      "person_name": "ewtgger",
+      "status": "RETURNED"
+    },
+    {
+      "id": 11,
+      "book_id": 1,
+      "person_id": "567356",
+      "person_name": "rthrthj",
+      "status": "RETURNED"
+    },
+    {
+      "id": 12,
+      "book_id": 43,
+      "person_id": "46",
+      "person_name": "keerti",
+      "status": "RETURNED"
+    },
+    {
+      "id": 13,
+      "book_id": 2,
+      "person_id": "458",
+      "person_name": "abhiram",
+      "status": "RETURNED"
+    },
+    {
+      "id": 14,
+      "book_id": 14,
+      "person_id": "27",
+      "person_name": "hari",
+      "status": "RETURNED"
+    },
+    {
+      "id": 15,
+      "book_id": 2,
+      "person_id": "aregareg",
+      "person_name": "regre",
+      "status": "RETURNED"
+    },
+    {
+      "id": 16,
+      "book_id": 2,
+      "person_id": "arega",
+      "person_name": "rga",
+      "status": "RETURNED"
+    },
+    {
+      "id": 17,
+      "book_id": 4,
+      "person_id": "argaer",
+      "person_name": "ergearw",
+      "status": "RETURNED"
+    },
+    {
+      "id": 18,
+      "book_id": 2,
+      "person_id": "458",
+      "person_name": "424138",
+      "status": "RETURNED"
+    },
+    {
+      "id": 19,
+      "book_id": 1,
+      "person_id": "1",
+      "person_name": "ishwar",
+      "status": "RETURNED"
+    },
+    {
+      "id": 20,
+      "book_id": 2,
+      "person_id": "afdad",
+      "person_name": "adfa",
+      "status": "RETURNED"
+    },
+    {
+      "id": 21,
+      "book_id": 1,
+      "person_id": "1",
+      "person_name": "ishwar",
+      "status": "ISSUED"
+    },
+    {
+      "id": 22,
+      "book_id": 6,
+      "person_id": "1",
+      "person_name": "ishwar",
+      "status": "ISSUED"
+    },
+    {
+      "id": 23,
+      "book_id": 3,
+      "person_id": "1",
+      "person_name": "ishwar",
+      "status": "ISSUED"
+    },
+    {
+      "id": 24,
+      "book_id": 2,
+      "person_id": "1",
+      "person_name": "ishwar",
+      "status": "ISSUED"
+    },
+    {
+      "id": 25,
+      "book_id": 2,
+      "person_id": "2",
+      "person_name": "haritej",
+      "status": "RETURNED"
+    },
+    {
+      "id": 26,
+      "book_id": 2,
+      "person_id": "ru",
+      "person_name": "rhy",
+      "status": "RETURNED"
+    },
+    {
+      "id": 27,
+      "book_id": 20,
+      "person_id": "1",
+      "person_name": "ishwar",
+      "status": "ISSUED"
+    },
+    {
+      "id": 28,
+      "book_id": 21,
+      "person_id": "1",
+      "person_name": "ishwar",
+      "status": "ISSUED"
+    }
+  ],
+  "reservations": [
+    {
+      "id": 1,
+      "book_id": 43,
+      "user_id": 1,
+      "status": "issued"
+    },
+    {
+      "id": 2,
+      "book_id": 1,
+      "user_id": 1,
+      "status": "issued"
+    },
+    {
+      "id": 3,
+      "book_id": 1,
+      "user_id": 1,
+      "status": "issued"
+    },
+    {
+      "id": 4,
+      "book_id": 2,
+      "user_id": 1,
+      "status": "issued"
+    },
+    {
+      "id": 5,
+      "book_id": 3,
+      "user_id": 1,
+      "status": "issued"
+    },
+    {
+      "id": 6,
+      "book_id": 6,
+      "user_id": 1,
+      "status": "issued"
+    },
+    {
+      "id": 7,
+      "book_id": 40,
+      "user_id": 1,
+      "status": "reserved"
+    },
+    {
+      "id": 8,
+      "book_id": 2,
+      "user_id": 2,
+      "status": "issued"
+    },
+    {
+      "id": 9,
+      "book_id": 2,
+      "user_id": 1,
+      "status": "reserved"
+    },
+    {
+      "id": 10,
+      "book_id": 3,
+      "user_id": 1,
+      "status": "reserved"
+    },
+    {
+      "id": 11,
+      "book_id": 4,
+      "user_id": 1,
+      "status": "reserved"
+    },
+    {
+      "id": 12,
+      "book_id": 21,
+      "user_id": 1,
+      "status": "issued"
+    },
+    {
+      "id": 13,
+      "book_id": 20,
+      "user_id": 1,
+      "status": "issued"
+    },
+    {
+      "id": 14,
+      "book_id": 16,
+      "user_id": 1,
+      "status": "reserved"
+    },
+    {
+      "id": 15,
+      "book_id": 5,
+      "user_id": 1,
+      "status": "reserved"
+    }
+  ],
+  "issued_books_schema": [
+    {
+      "Field": "id",
+      "Type": "int"
+    },
+    {
+      "Field": "book_id",
+      "Type": "int"
+    },
+    {
+      "Field": "person_name",
+      "Type": "varchar(255)"
+    },
+    {
+      "Field": "person_id",
+      "Type": "varchar(100)"
+    },
+    {
+      "Field": "issue_date",
+      "Type": "date"
+    },
+    {
+      "Field": "return_date",
+      "Type": "date"
+    },
+    {
+      "Field": "status",
+      "Type": "varchar(20)"
+    }
+  ]
+}

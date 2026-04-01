@@ -1,0 +1,210 @@
+/* =============================================
+   ISSUE BOOK PAGE — User Select Modal
+   ============================================= */
+
+.issue-btn {
+    background: linear-gradient(135deg, #1a73e8, #0d5db8);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 7px 18px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.81rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(26, 115, 232, 0.3);
+    transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.issue-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 16px rgba(26, 115, 232, 0.4);
+}
+
+.issue-btn:disabled {
+    background: #e0e0e0;
+    color: #aaa;
+    box-shadow: none;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* ── Modal overlay ── */
+.issue-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    backdrop-filter: blur(4px);
+    animation: overlayIn 0.15s ease;
+}
+
+@keyframes overlayIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* ── Modal card ── */
+.issue-modal {
+    background: #fff;
+    border-radius: 20px;
+    width: 420px;
+    max-width: 95vw;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.22);
+    overflow: hidden;
+    animation: modalIn 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes modalIn {
+    from {
+        transform: translateY(28px) scale(0.97);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+    }
+}
+
+/* ── Header ── */
+.issue-modal-header {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+    padding: 20px 26px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.issue-modal-header h3 {
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+/* ── Body ── */
+.issue-modal-body {
+    padding: 24px 26px;
+}
+
+.issue-book-name {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin: 0 0 4px;
+}
+
+.issue-author {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.84rem;
+    color: #999;
+    margin: 0 0 22px;
+}
+
+.issue-label {
+    display: block;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #aaa;
+    margin-bottom: 8px;
+}
+
+.issue-select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1.5px solid #e8e8e8;
+    border-radius: 10px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.88rem;
+    color: #333;
+    background: #fafafa;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    margin-bottom: 18px;
+    cursor: pointer;
+}
+
+.issue-select:focus {
+    border-color: #1a73e8;
+    box-shadow: 0 0 0 3px rgba(26, 115, 232, 0.1);
+    background: #fff;
+}
+
+.issue-date-note {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.83rem;
+    color: #888;
+    background: #f8f8f8;
+    border-radius: 8px;
+    padding: 10px 14px;
+    border: 1px solid #f0f0f0;
+}
+
+/* ── Footer ── */
+.issue-modal-footer {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    padding: 16px 26px;
+    border-top: 1px solid #f5f5f5;
+    background: #fafafa;
+}
+
+.btn-cancel {
+    background: #fff;
+    border: 1.5px solid #e8e8e8;
+    color: #666;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.84rem;
+    font-weight: 500;
+    padding: 9px 22px;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: all 0.15s;
+}
+
+.btn-cancel:hover {
+    background: #f5f5f5;
+    border-color: #ccc;
+    color: #333;
+}
+
+.btn-issue-confirm {
+    background: linear-gradient(135deg, #1a73e8, #0d5db8);
+    border: none;
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.84rem;
+    font-weight: 700;
+    padding: 9px 24px;
+    border-radius: 9px;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(26, 115, 232, 0.35);
+    transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.btn-issue-confirm:hover:not(:disabled) {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 20px rgba(26, 115, 232, 0.45);
+}
+
+.btn-issue-confirm:disabled {
+    background: #e0e0e0;
+    color: #aaa;
+    box-shadow: none;
+    cursor: not-allowed;
+}
